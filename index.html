@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kelly Chen 陳俋璇</title>
-<meta name="description" content="Kelly Chen — Tax and treasury background, now building data skills. Open to Junior Data / Business Analyst roles in FinTech.">
+<meta name="description" content="Kelly Chen — Tax and treasury background, now building data skills. Open to Data Analyst / Business Analyst roles in FinTech and finance.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -126,6 +126,7 @@ nav ul a:hover{color:var(--ink)}
 .job .kpi div{border-left:2px solid var(--line2);padding-left:12px}
 .job .kpi b{display:block;font:600 22px/1.1 "IBM Plex Sans","Noto Sans TC",sans-serif;white-space:nowrap}
 .job .kpi span{font-size:13px;color:var(--mute)}
+.job .kpi b span{font:inherit;color:inherit}
 .older{color:var(--mute);font-size:14px;margin:18px 0 0}
 /* projects */
 .proj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
@@ -182,12 +183,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <header class="band hero" id="top"><div class="wrap">
   <div class="top">
     <div>
-      <div class="status"><i></i><span lang="zh">正在找 Junior Data / Business Analyst 職缺・金融科技</span><span lang="en">Open to Junior Data / Business Analyst roles in FinTech</span></div>
+      <div class="status"><i></i><span lang="zh">正在找數據分析師／商業分析師職缺・金融科技與金融業</span><span lang="en">Open to Data Analyst / Business Analyst roles in FinTech and finance</span></div>
       <h1>Kelly Chen<em class="slogan">Never try, never know.</em>
         <small lang="zh">在每一段職涯裡，我都是那個讓流程持續變好的人，也一直期許自己成為更厲害的人。</small>
         <small lang="en">In every role, I've been the one who keeps making things better, and I keep pushing to become truly great at what I do.</small></h1>
-      <p class="sum" lang="zh">5 年多公部門財稅經歷，接著在跨境支付公司負責 USD / USDT 資金調度。我擅長找出流程裡的痛點，再和 AI 協作把它做成工具，兩套營運系統就是這樣上線的。</p>
-      <p class="sum" lang="en">Five-plus years in Taiwan's public tax administration, then treasury operations at a cross-border payments company. I find the pain points in a workflow and turn them into tools with AI as my build partner; that is how two internal systems went live for the Philippines team.</p>
+      <p class="sum" lang="zh">5 年多公部門財稅經歷，接著在跨境支付業務擔任財務資金管理分析師。我主導設計 USD / USDT 財務儀表板，讓損益從月底結算變成逐筆即時檢視；也定義需求與流程，和 AI 協作完成兩套營運系統。</p>
+      <p class="sum" lang="en">Five-plus years in Taiwan's public tax administration, then treasury analysis for a cross-border payments business. I led the design of a USD / USDT finance dashboard that moved P&amp;L from month-end closing to a live, per-transaction view, and defined the requirements and workflows for two internal systems built with AI.</p>
       <div class="cta">
         <a class="btn pri" href="#contact"><span lang="zh">聯絡我</span><span lang="en">Get in touch</span></a>
         <a class="btn" href="https://www.linkedin.com/in/kelly-chen-1a68543b4">LinkedIn</a>
@@ -240,8 +241,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="band contact" id="contact"><div class="wrap">
   <div>
     <h2>I would welcome the opportunity to connect further.</h2>
-    <p class="lead" lang="zh">台北、混合或遠端皆可。課程 2027 年 2 月結訓，現在可以安排面談。</p>
-    <p class="lead" lang="en">Based in Taipei, open to hybrid and remote. Program ends February 2027; available to interview now.</p>
+    <p class="lead" lang="zh">台北、混合或遠端皆可。課程 2027 年 2 月結訓，現在可以安排面談，到職日可談。</p>
+    <p class="lead" lang="en">Based in Taipei, open to hybrid and remote. Program ends February 2027; available to interview now, start date negotiable.</p>
   </div>
   <div>
     <p class="mail">kelly.chen.ai.data@gmail.com</p>
@@ -256,7 +257,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <script>
 {
-const T0=2015+8/12,T1=2027+3/12,ym=(y,m)=>y+(m-1)/12,pct=t=>(t-T0)/(T1-T0)*100,NOW=ym(2026,11.8);
+const T0=2015+8/12,T1=2027+3/12,ym=(y,m)=>y+(m-1)/12,pct=t=>(t-T0)/(T1-T0)*100,NOW=ym(2026,12.8);
 const SEG=[
  {lane:0,a:ym(2015,9),b:ym(2019,6),c:"",zh:"高雄科大 財稅",en:"NKUST, Taxation",id:"older"},
  {lane:0,a:ym(2026,9),b:ym(2027,2),c:"now",zh:"AI 大數據班",en:"Data program",id:"j-ai"},
@@ -270,32 +271,35 @@ const JOBS=[
   b:[["課程涵蓋 SQL、Python 與 BI 工具，已完成 Tableau 與 Power BI 兩個小組專案","Coursework in SQL, Python and BI tools; completed team projects in Tableau and Power BI"],["兩個小組資料分析專案，擔任統籌與整合","Two team analytics projects; led coordination and integration"]],
   k:[["92,250",["筆 IoT 感測紀錄","IoT sensor records"]],["108,281",["筆公司解散登記","company dissolution records"]]]},
  {id:"j-sp",w:["2026.05 – 2026.09","May – Sep 2026"],t:["財務資金管理分析師","Treasury Analyst"],o:["有福智能科技｜SkyPay 跨境支付・台北","Craft AI Solutions | SkyPay cross-border payments · Taipei"],
-  b:[["負責 USD / USDT 資金調度、國內外電匯與流動性規劃","Managed USD / USDT treasury, domestic and international wires, and liquidity planning"],["監控銀行餘額、利率與匯率波動，以 Excel 進行匯率風險評估","Monitored bank balances, rates and FX moves; assessed FX risk in Excel"],["一個月內建置營運績效系統，再推出 AutoTools 表單自動化","Shipped an operations and P&L system within one month, then built AutoTools form automation"]],
-  k:[["−70%",["重複打字工時","manual data entry"]],["−80%",["重複性工時","repetitive work hours"]],["100%",["寄送準確率","dispatch accuracy"]]]},
+  b:[["主導設計 USD / USDT 即時財務儀表板，定義交易量、利潤與月成長率的計算口徑，損益由月底結算改為逐筆即時檢視","Led the design of a real-time USD / USDT dashboard and defined its volume, profit and growth metrics, moving P&L from month-end closing to a live view"],["主導財務管理系統的需求、流程與驗證（程式以 AI 協作完成），將 7 種交易類型與 3 類計費規則統一為單一損益算法","Led requirements, workflow and validation of the finance system (code built with AI), unifying 7 transaction types and 3 fee rules into one P&L method"],["比對內部帳務與銀行對帳單，追蹤餘額與匯率變化，提供資金調度依據","Reconciled internal records with bank statements and tracked balances and FX rates to support funding decisions"]],
+  k:[[["即時","Live"],["損益檢視，原為月底結算","P&L view, previously month-end"]],["7 → 1",["人工步驟整合為一條流程","manual steps merged into one workflow"]],["0",["重複寄信","duplicate emails"]]]},
  {id:"j-kl",w:["2023.10 – 2026.05","Oct 2023 – May 2026"],t:["稅務員","Tax Officer"],o:["基隆市稅務局","Keelung City Tax Bureau"],
-  b:[["負責欠稅移送執行，與金融機構合作查詢並整理欠稅人存款資料","Handled tax-arrears enforcement referrals; worked with banks to retrieve and organize debtor deposit data"],["清理納稅義務人報表，產出欠稅分析、移送執行月報與大額欠稅報告","Cleaned taxpayer data and produced arrears analysis, monthly enforcement and large-arrears reports"]],
-  k:[["2024",["在職考取高考三級財稅行政","passed the Senior Civil Service Exam while working"]]]},
+  b:[["彙整 10 餘類欠稅清冊，比對執行分署與金融機構回傳的資料檔，更新案件狀態","Consolidated 10+ tax-arrears lists and matched files returned by enforcement agencies and banks to keep case status current"],["承辦巨額欠稅保全案，分析財產資料並選定保全標的，促成該案欠稅全額繳清","Handled a large tax-arrears preservation case: analyzed asset data and selected the property to secure, leading to full payment"],["清理納稅義務人報表，產出欠稅分析、移送執行月報與大額欠稅報告","Cleaned taxpayer data and produced arrears analysis, monthly enforcement and large-arrears reports"]],
+  k:[[["第 1 名","No. 1"],["單位獲財政部評比丙組","bureau's rank in its group, Ministry of Finance review"]],["2024",["在職考取高考三級財稅行政","passed the Senior Civil Service Exam while working"]]]},
  {id:"j-yl",w:["2020.12 – 2023.10","Dec 2020 – Oct 2023"],t:["科員","Tax Administration Officer"],o:["宜蘭縣政府財政稅務局","Yilan County Finance and Tax Bureau"],
-  b:[["審核 50 多個機關的公有財產異動，確保產籍資料正確","Reviewed public-property changes across 50+ government agencies to keep asset records accurate"],["以 Excel 進階公式自動化多系統資料比對與異常管理","Automated cross-system data matching and exception handling with advanced Excel"]],
-  k:[["50+",["個機關的財產資料","agencies' asset records"]]]}
+  b:[["分析扣繳單位設立資料，比對公庫解繳紀錄與租借契約，查出 17 所學校有外部團體設址的異常，並整合 4 個單位推動改善","Matched withholding-unit registrations with treasury payment records and lease contracts, found irregular use of premises by outside groups at 17 schools, and coordinated four agencies on improvements"],["審核約 50 個機關的公有財產異動，確保產籍資料正確","Reviewed public-property changes across about 50 government agencies to keep asset records accurate"],["以 Excel VLOOKUP 等公式比對財產管理系統與多目標系統，更正不一致資料","Matched records across two systems with Excel formulas such as VLOOKUP and corrected inconsistencies"]],
+  k:[["17",["所學校的異常","schools with irregularities"]],["~50",["個機關的財產資料","agencies' asset records"]]]}
 ];
 const PJ=[
- {k:["金融科技・BI","FinTech · BI"],h:["USD / USDT 營運與績效分析系統","USD / USDT Operations & P&L System"],p:["把手動複製貼上的換匯結算，改成批次匯入、兩步驟對帳確認，並以 FIFO 與加權平均即時試算毛利。","Replaced copy-paste FX settlement with batch import, two-step reconciliation and real-time margin under FIFO and weighted-average costing."],n:"−70%",ns:["重複打字工時","manual data entry"],c:["流程重構","AI 協作開發","Dashboard"],f:"fx"},
- {k:["自動化","Automation"],h:["AutoTools 表單派發管線","AutoTools Dispatch Pipeline"],p:["7 道人工步驟串成一條管線。系統只產生草稿，寄送由人確認，並附雙語操作手冊。","Seven manual steps became one pipeline. The system drafts, a person approves every send; shipped with a bilingual SOP."],n:"−80%",ns:["重複性工時","repetitive work hours"],c:["流程設計","AI 協作開發","Human-in-the-loop"],f:"pipe"},
+ {k:["金融科技・BI","FinTech · BI"],h:["USD / USDT 營運與績效分析系統","USD / USDT Operations & P&L System"],p:["我主導設計財務儀表板與指標口徑，把手動複製貼上的換匯結算改成批次匯入與兩步驟對帳確認，損益逐筆即時呈現。程式以 AI 協作完成。","I led the design of the dashboard and its metrics, replacing copy-paste FX settlement with batch import, two-step reconciliation and live per-transaction P&L. Code built with AI."],n:["月底 → 即時","Month-end → Live"],ns:["損益檢視","P&L view"],c:["流程重構","AI 協作開發","Dashboard"],f:"fx"},
+ {k:["自動化","Automation"],h:["AutoTools 表單派發管線","AutoTools Dispatch Pipeline"],p:["7 道人工步驟串成一條管線。系統只產生草稿，寄送由人確認，並附雙語操作手冊。","Seven manual steps became one pipeline. The system drafts, a person approves every send; shipped with a bilingual SOP."],n:"7 → 1",ns:["人工步驟","manual steps"],c:["流程設計","AI 協作開發","Human-in-the-loop"],f:"pipe"},
+ {k:["小組專案（3 人）・組長兼 PM・進行中","Team project · Lead & PM · In progress"],h:["政府資訊採購標案分析","Government IT Tender Analytics"],p:["我擔任組長兼 PM，主導得標廠商分析：比對決標公告與商工登記，完成廠商查詢 API 與 2 張圖表，並設計資料驗證與進度儀表板。程式以 AI 協作完成。","As team lead and PM, I led the vendor analysis: matched award notices with company registry data, delivered the vendor API and two charts, and designed the data checks and progress dashboard. Code built with AI."],n:"3,045",ns:["家得標廠商","winning vendors"],c:["資料驗證","專案管理","AI 協作開發"],f:"match",l:[["Progress","https://kellychen413.github.io/Team-Project_gov-it-tender-analytics/"],["GitHub","https://github.com/KellyChen413/Team-Project_gov-it-tender-analytics"]]},
  {k:["小組專案・Power BI","Team project · Power BI"],h:["哪些公司最快解散？","Which companies dissolve fastest?"],p:["經濟部 60 個月、108,281 筆解散登記。資本額 10 萬以下又登記在群聚地址的公司，一年內解散率達 37.5%。","60 months and 108,281 dissolution records. Firms under NT$100K capital at clustered addresses had a 37.5% one-year dissolution rate."],n:"8.0% → 37.5%",ns:["一年內解散率","one-year dissolution rate"],c:["Power BI","DAX","Drill-through"],f:"bars",l:[["GitHub","https://github.com/KellyChen413/PowerBI_Group_Company-Dissolution-Registration-Analysis"]]},
  {k:["小組專案・Tableau","Team project · Tableau"],h:["工廠設備感測儀表板","Factory Sensor Dashboard"],p:["45 台設備、92,250 筆紀錄。408 筆馬達過熱分散在全部 10 台馬達，代表監控要做到每一台。","45 machines, 92,250 readings. 408 overheating events spread across all 10 motors, so monitoring must cover every unit."],n:"10 / 10",ns:["台馬達有過熱紀錄","motors with overheating"],c:["Tableau","SQL","Storytelling"],f:"dots",l:[["Live","https://kellychen413.github.io/iot-tableau-group/"],["GitHub","https://github.com/KellyChen413/iot-tableau-group"]]},
+ {k:["課程個人實作・模擬資料","Individual course lab · Simulated data"],h:["會員資料治理","Member Data Governance"],p:["把格式不一的會員紀錄標準化並歸戶，整合電商與門市交易，再用 10 條資料品質規則把關，未達門檻就中止流程。程式以 AI 協作完成。","Standardized and matched messy member records, combined online and store sales, and added a 10-rule data-quality scorecard that stops the pipeline when key checks fail. Code built with AI."],n:"830 → 800",ns:["筆紀錄歸戶為會員","records resolved to members"],c:["資料品質","資料歸戶","AI 協作開發"],f:"merge",l:[["GitHub","https://github.com/KellyChen413/data-governance-lab"]]},
+ {k:["個人學習專案，非工作經驗","Personal learning project, not work experience"],h:["AI 法遵副駕駛（AML）","AML Compliance Co-Pilot"],p:["設計交易警示規則與人工覆核流程，並驗證結果。全數使用模擬與公開資料，程式以 AI 協作完成。","Designed transaction-alert rules and a human review flow, then validated the results. Simulated and public data only; code built with AI."],c:["規則設計","人工覆核","AI 協作開發"],f:"review",l:[["Live","https://projectaml-compliance-co-pilot-ppnpdfdwitb7qgx8anqsl3.streamlit.app/"]]},
  {k:["個人專案・規則引擎","Personal · Rule engine"],h:["繼承系統表自動產生（雛形）","Inheritance Chart Generator (prototype)"],p:["把稅務實務中最耗時的文書做成離線工具：判斷法定繼承人、計算應繼分、產生樹狀圖。我設計判斷規則，程式與 AI 協作完成。範例資料皆為虛構。","An offline tool for a slow tax-office task: identify legal heirs, compute statutory shares and draw the family tree. I designed the rules; the code was built with AI. Sample data is fictional."],n:"0",ns:["對外連線，全程本機","network calls; runs fully offline"],c:["規則設計","AI 協作開發","個資保護"],f:"tree",l:[["GitHub","https://github.com/KellyChen413/Project_Inheritance-Chart"]]},
  {k:["小組作業・風險分析","Team project · Risk"],h:["資安情境風險矩陣","Security Risk Matrix"],p:["27 個資安情境以「可能性 × 衝擊」評分，整理成 5×5 風險矩陣與三階段改善路線。","Scored 27 security scenarios on likelihood × impact and mapped them to a 5×5 matrix with a three-phase roadmap."],n:"27",ns:["個情境評估","scenarios assessed"],c:["Risk scoring","GitHub Pages"],img:"shot-security.jpg",l:[["Live","https://kellychen413.github.io/0930wikiteamwork-Information-security/%E8%B3%87%E5%AE%89%E6%83%85%E5%A2%83%E9%A2%A8%E9%9A%AA%E5%88%86%E6%9E%90%E5%A0%B1%E5%91%8A.html"],["GitHub","https://github.com/KellyChen413/0930wikiteamwork-Information-security"]]}
 ];
 const FG=[
  ["5+","",["年公部門財稅經歷","years in public tax administration"],["宜蘭縣財政稅務局與基隆市稅務局，處理公有財產與欠稅移送執行資料。","Yilan and Keelung tax bureaus: public-property records and tax-arrears enforcement data."]],
- ["2","a",["套財務營運系統，交付海外團隊每日使用","finance systems in daily use by an overseas team"],["USD / USDT 營運績效系統與 AutoTools，交付菲律賓 SkyPay 營運團隊。","A USD / USDT operations and P&L system plus AutoTools, both used daily by the SkyPay team in the Philippines."]],
- ["−80%","a",["重複性工時（AutoTools）","repetitive work hours cut by AutoTools"],["7 道人工步驟串成一條管線，寄送準確率 100%，發送權保留給人。","Seven manual steps merged into one pipeline with 100% dispatch accuracy; a person approves every send."]],
+ ["2","a",["套財務營運系統，交付海外團隊使用","finance systems delivered to an overseas team"],["USD / USDT 營運績效系統與 AutoTools，交付菲律賓 SkyPay 營運團隊。","A USD / USDT operations and P&L system plus AutoTools, both delivered to the SkyPay team in the Philippines."]],
+ ["7 → 1","a",["人工步驟整合為一條流程（AutoTools）","manual steps merged into one workflow (AutoTools)"],["系統只建立草稿，寄出前由人確認，上線後零重複寄信。","The system only drafts; a person approves every send. No duplicate emails since launch."]],
  ["200K+","",["筆資料，課程分析專案","records analyzed in course projects"],["IoT 感測 92,250 筆（Tableau）＋公司解散登記 108,281 筆（Power BI）。","92,250 IoT sensor readings in Tableau plus 108,281 company dissolution records in Power BI."]]
 ];
 const SKG=[
- [["資料分析","Data analysis"],[["Power BI（DAX、鑽研分析）","Power BI (DAX, drill-through)"],["Tableau","Tableau"],["Excel 進階","Advanced Excel"],["資料清理與報表製作","Data cleaning & reporting"],["SQL（基礎查詢）","SQL (basic queries)"]]],
- [["財務領域","Finance domain"],[["財務會計","Financial accounting"],["稅務法規","Tax regulations"],["跨境資金調度（USD / USDT）","Cross-border treasury (USD / USDT)"]]],
+ [["資料分析","Data analysis"],[["Power BI（DAX、鑽研分析）","Power BI (DAX, drill-through)"],["Tableau","Tableau"],["Excel 進階","Advanced Excel"],["資料清理與報表製作","Data cleaning & reporting"],["指標口徑定義","Metric definition"],["SQL（學習中）","SQL (learning)"]]],
+ [["財務領域","Finance domain"],[["財務會計","Financial accounting"],["稅務行政實務","Tax administration"],["跨境資金調度（USD / USDT）","Cross-border treasury (USD / USDT)"]]],
  [["流程改善與協作","Process & collaboration"],[["流程痛點分析與改善","Process analysis & improvement"],["AI 協作開發（需求與流程設計）","AI-assisted building (requirements & workflow design)"],["數據簡報與說故事","Data storytelling & presenting"],["專案統籌","Project coordination"]]]
 ];
 const CR1=[["Microsoft 認證：AI 商業專業人士（AB-730）","Microsoft Certified: AI Business Professional (AB-730)","2026"],["公務人員高等考試三級｜財稅行政","Senior Civil Service Exam, Grade 3 — Tax Administration","2024"],["Generative AI Foundations｜Pearson","Generative AI Foundations — Pearson","2026"],["Introduction to SQL、Python｜DataCamp","Introduction to SQL and Python — DataCamp","2026"],["證券商業務員","Securities Broker Representative License","2018"]];
@@ -310,7 +314,7 @@ const axis=document.getElementById("axis");
 axis.innerHTML=[2016,2018,2020,2022,2024].map(y=>`<span style="left:${pct(y)}%">${y}</span>`).join("");
 lanes.addEventListener("click",e=>{const b=e.target.closest(".seg");if(!b)return;const el=document.getElementById(b.dataset.id)||document.querySelector(".older:not([hidden])");if(!el)return;el.scrollIntoView({block:"center"});document.querySelectorAll(".job.hit").forEach(j=>j.classList.remove("hit"));el.classList.add("hit")});
 /* jobs */
-document.getElementById("exp").innerHTML=JOBS.map(j=>`<article class="job" id="${j.id}"><div class="when"><b>${bi(j.w[0],j.w[1])}</b></div><div><h3>${bi(j.t[0],j.t[1])}</h3><div class="org">${bi(j.o[0],j.o[1])}</div><ul>${j.b.map(b=>`<li lang="zh">${esc(b[0])}</li><li lang="en">${esc(b[1])}</li>`).join("")}</ul></div><div class="kpi">${j.k.map(k=>`<div><b>${esc(k[0])}</b>${bi(k[1][0],k[1][1])}</div>`).join("")}</div></article>`).join("");
+document.getElementById("exp").innerHTML=JOBS.map(j=>`<article class="job" id="${j.id}"><div class="when"><b>${bi(j.w[0],j.w[1])}</b></div><div><h3>${bi(j.t[0],j.t[1])}</h3><div class="org">${bi(j.o[0],j.o[1])}</div><ul>${j.b.map(b=>`<li lang="zh">${esc(b[0])}</li><li lang="en">${esc(b[1])}</li>`).join("")}</ul></div><div class="kpi">${j.k.map(k=>`<div><b>${Array.isArray(k[0])?bi(k[0][0],k[0][1]):esc(k[0])}</b>${bi(k[1][0],k[1][1])}</div>`).join("")}</div></article>`).join("");
 document.querySelectorAll(".older").forEach(o=>o.id="older");
 /* project figures: thin, chart-like */
 const A="#00f0ff",G="#2a2a33",M="#a1a1aa";
@@ -319,12 +323,16 @@ const FIG={
  pipe:`<svg viewBox="0 0 320 180"><line x1="30" x2="290" y1="90" y2="90" stroke="${G}" stroke-width="2"/>${[...Array(7)].map((_,i)=>`<circle cx="${30+i*43.3}" cy="90" r="9" fill="${i==6?A:"#0e1116"}" stroke="${i==6?A:M}" stroke-width="2"/>`).join("")}<text x="30" y="130" fill="${M}" font-size="12" font-family="IBM Plex Sans,sans-serif">7 manual steps</text><text x="290" y="130" fill="${A}" font-size="12" font-family="IBM Plex Sans,sans-serif" text-anchor="end">1 pipeline</text></svg>`,
  bars:`<svg viewBox="0 0 320 180">${[["All",8],["<100K",23.6],["+ cluster",37.5]].map((r,i)=>`<text x="16" y="${54+i*44}" fill="${M}" font-size="12" font-family="IBM Plex Sans,sans-serif">${r[0]}</text><rect x="90" y="${42+i*44}" width="${r[1]*4.8}" height="16" rx="2" fill="${i==2?A:G}"/><text x="${96+r[1]*4.8}" y="${55+i*44}" fill="#eef1f5" font-size="12" font-family="IBM Plex Sans,sans-serif">${r[1]}%</text>`).join("")}</svg>`,
  dots:`<svg viewBox="0 0 320 180">${[...Array(10)].map((_,i)=>{const x=40+(i%5)*60,y=i<5?66:124;return `<circle cx="${x}" cy="${y}" r="20" fill="none" stroke="${G}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${5+(i*7%9)}" fill="${A}" opacity=".85"/>`}).join("")}</svg>`,
+ match:`<svg viewBox="0 0 320 180"><circle cx="130" cy="84" r="50" fill="none" stroke="${M}" stroke-width="2"/><circle cx="190" cy="84" r="50" fill="none" stroke="${M}" stroke-width="2"/><path d="M160,44A50,50 0 0 1 160,124A50,50 0 0 1 160,44Z" fill="${A}" opacity=".85"/><text x="72" y="162" fill="${M}" font-size="12" font-family="IBM Plex Sans,sans-serif">Awards</text><text x="248" y="162" fill="${M}" font-size="12" font-family="IBM Plex Sans,sans-serif" text-anchor="end">Registry</text></svg>`,
+ merge:`<svg viewBox="0 0 320 180">${[36,72,108,144].map((y,i)=>`<path d="M62,${y}C130,${y} 150,${i<3?72:144} 238,${i<3?72:144}" fill="none" stroke="${G}" stroke-width="2"/><circle cx="54" cy="${y}" r="8" fill="#0e1116" stroke="${M}" stroke-width="2"/>`).join("")}<circle cx="250" cy="72" r="12" fill="${A}"/><circle cx="250" cy="144" r="12" fill="${A}"/></svg>`,
+ review:`<svg viewBox="0 0 320 180">${[["Alert",60],["Score",160],["Review",260]].map((s,i)=>`${i?`<path d="M${s[1]-66},84H${s[1]-36}" stroke="${G}" stroke-width="2"/>`:""}<rect x="${s[1]-34}" y="66" width="68" height="36" rx="6" fill="${i==2?A:"#0e1116"}" stroke="${i==2?A:M}" stroke-width="2"/><text x="${s[1]}" y="88" fill="${i==2?"#0e1116":M}" font-size="12" font-family="IBM Plex Sans,sans-serif" text-anchor="middle">${s[0]}</text>`).join("")}</svg>`,
  tree:`<svg viewBox="0 0 320 180"><path d="M160,46V74M90,74H230M90,74V100M230,74V112M188,126H272M188,126V138M272,126V138" stroke="${G}" stroke-width="2" fill="none"/>${[[160,36,1],[90,108,0],[230,108,0],[188,150,0],[272,150,0]].map(n=>`<rect x="${n[0]-30}" y="${n[1]-12}" width="60" height="24" rx="5" fill="${n[2]?A:"#0e1116"}" stroke="${n[2]?A:M}"/>`).join("")}</svg>`
 };
-const CH={"流程重構":"Process redesign","AI 協作開發":"AI-assisted build","流程設計":"Workflow design","規則設計":"Rule design","個資保護":"Privacy by design"};
+const CH={"流程重構":"Process redesign","AI 協作開發":"AI-assisted build","流程設計":"Workflow design","規則設計":"Rule design","個資保護":"Privacy by design","資料驗證":"Data validation","專案管理":"Project management","資料品質":"Data quality","資料歸戶":"Record matching","人工覆核":"Human review"};
+const nb=v=>Array.isArray(v)?bi(v[0],v[1]):esc(v);
 const TURN=bi("點擊翻面","Tap to flip");
 document.getElementById("figs").innerHTML=FG.map(f=>`<div class="flip" tabindex="0" role="button" aria-pressed="false"><div class="in"><div class="face front"><b class="${f[1]}">${esc(f[0])}</b>${bi(f[2][0],f[2][1])}<span class="turn">${TURN}</span></div><div class="face back"><p lang="zh">${esc(f[3][0])}</p><p lang="en">${esc(f[3][1])}</p></div></div></div>`).join("");
-document.getElementById("proj").innerHTML=PJ.map(p=>`<div class="flip pc" tabindex="0" role="button" aria-pressed="false"><div class="in"><div class="face front"><div class="fig">${p.img?`<img src="${p.img}" alt="">`:FIG[p.f]}</div><span class="kind">${bi(p.k[0],p.k[1])}</span><h3>${bi(p.h[0],p.h[1])}</h3><div class="num">${esc(p.n)}<small>${bi(p.ns[0],p.ns[1])}</small></div><span class="turn">${TURN}</span></div><div class="face back"><span class="kind">${bi(p.k[0],p.k[1])}</span><h3>${bi(p.h[0],p.h[1])}</h3><p lang="zh">${esc(p.p[0])}</p><p lang="en">${esc(p.p[1])}</p><div class="chips">${p.c.map(c=>CH[c]?bi(c,CH[c]):`<span>${esc(c)}</span>`).join("")}</div>${p.l?`<div class="links">${p.l.map(l=>`<a href="${l[1]}">${l[0]} ↗</a>`).join("")}</div>`:""}</div></div></div>`).join("");
+document.getElementById("proj").innerHTML=PJ.map(p=>`<div class="flip pc" tabindex="0" role="button" aria-pressed="false"><div class="in"><div class="face front"><div class="fig">${p.img?`<img src="${p.img}" alt="">`:FIG[p.f]}</div><span class="kind">${bi(p.k[0],p.k[1])}</span><h3>${bi(p.h[0],p.h[1])}</h3>${p.n?`<div class="num">${nb(p.n)}<small>${bi(p.ns[0],p.ns[1])}</small></div>`:""}<span class="turn">${TURN}</span></div><div class="face back"><span class="kind">${bi(p.k[0],p.k[1])}</span><h3>${bi(p.h[0],p.h[1])}</h3><p lang="zh">${esc(p.p[0])}</p><p lang="en">${esc(p.p[1])}</p><div class="chips">${p.c.map(c=>CH[c]?bi(c,CH[c]):`<span>${esc(c)}</span>`).join("")}</div>${p.l?`<div class="links">${p.l.map(l=>`<a href="${l[1]}">${l[0]} ↗</a>`).join("")}</div>`:""}</div></div></div>`).join("");
 const flips=()=>document.querySelectorAll(".flip");
 const tog=el=>{const on=!el.classList.contains("on");el.classList.toggle("on",on);el.setAttribute("aria-pressed",on)};
 document.addEventListener("click",e=>{if(e.target.closest("a"))return;const f=e.target.closest(".flip");if(f)tog(f)});
