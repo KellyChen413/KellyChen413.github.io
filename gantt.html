@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>甘特圖進度儀表板｜Kelly Chen</title>
+<meta name="description" content="How Kelly Chen turned a hand-updated Excel Gantt chart into a GitHub workflow that reports progress by itself.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Noto+Sans+TC:wght@400;700&family=Noto+Serif+TC:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050505;--panel:#0e0e11;--line:rgba(255,255,255,.12);--ink:#f4f4f6;--mute:#a1a1aa;--acc:#00f0ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif}
+html[data-lang=zh] [lang=en],html[data-lang=en] [lang=zh]{display:none!important}
+main,header{max-width:760px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:16px}
+a{color:var(--acc)}header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+button{min-height:44px;padding:0 14px;border:1px solid var(--line);background:none;color:var(--mute);font:inherit;font-size:14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#050505}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+h1,h2{font-family:"Noto Serif TC",serif;font-weight:600;text-wrap:balance}
+p,li{text-wrap:pretty}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.2;margin:32px 0 12px}
+h2{font-size:24px;line-height:1.35;margin:52px 0 10px}
+.lead{color:var(--mute);margin:0}
+li{margin:8px 0}
+footer{margin:56px 0 64px;padding-top:20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+</style>
+</head>
+<body>
+<header><a href="./#work">← Kelly Chen</a><div role="group" aria-label="Language"><button type="button" data-l="zh">中文</button><button type="button" data-l="en">EN</button></div></header>
+<main>
+<h1><span lang="zh">讓進度自己回報</span><span lang="en">Progress that reports itself</span></h1>
+<p class="lead" lang="zh">組員在 GitHub 更新任務，甘特圖就跟著更新</p>
+<p class="lead" lang="en">Turning a hand-updated Excel Gantt chart into a GitHub workflow that updates as the team works</p>
+
+<h2><span lang="zh">當時的情況</span><span lang="en">The situation</span></h2>
+<p lang="zh">團隊一邊要完成成果報告，一邊又開始做企業專題，每個人都很難抽身。這種時候，任務和進度如果沒有說清楚，很容易遺漏或拖延。</p>
+<p lang="en">The team was finishing one project report while starting a new industry project, and everyone was stretched. At times like that, unclear tasks and progress easily lead to missed work and delays.</p>
+
+<h2><span lang="zh">我發現的問題</span><span lang="en">What I noticed</span></h2>
+<p lang="zh">我一直覺得用 Excel 管專案，對團隊來說不夠直覺。成員做完事，還要有人記得去改表格，最後 PM 也得定期跟著更新。光是維護進度表就要花時間，而且每個人估進度的標準也不一樣。</p>
+<p lang="en">Running a project from Excel never felt intuitive to me. After finishing the work, someone still had to remember to edit the sheet, and the PM had to keep it current. The tracker became a second job, and everyone estimated progress differently.</p>
+
+<h2><span lang="zh">我的想法</span><span lang="en">The idea</span></h2>
+<p lang="zh">團隊本來就在 GitHub 上工作，那就讓成員在那裡領任務、更新進度、關閉任務，甘特圖由系統自動產生，大家就不用另外回報。</p>
+<p lang="en">The team already worked in GitHub. So let people pick up, update and close tasks there, and have the system turn those actions into a Gantt chart. Reporting stops being an extra step.</p>
+
+<h2><span lang="zh">怎麼做到</span><span lang="en">How it works</span></h2>
+<ol lang="zh">
+<li><b>任務放在 GitHub：</b>每項工作都有負責人和期限</li>
+<li><b>自動同步：</b>任務有變動或到了排定時間，GitHub Actions 就重新產生儀表板</li>
+<li><b>統一算法：</b>進度指標參考專案管理課程的教材，由 AI 協助寫成程式；第一個專案用預估人天加權，第二個專案改看驗收條件勾了幾項，任務關閉就算完成</li>
+<li><b>全組畫面：</b>一頁看到甘特圖、落後任務和風險；成員能看到自己前後有哪些任務，提早準備</li>
+<li><b>個人畫面：</b>切換到自己，就能看到上週、本週和下週的任務；需要交報告時，直接匯出 A4 PDF</li>
+<li><b>每日摘要：</b>在 5 人專案，系統每天把卡住、逾期、等審查和本週到期的項目推播到 Discord</li>
+</ol>
+<ol lang="en">
+<li><b>Tasks live in GitHub:</b> Each one has an owner and a due date</li>
+<li><b>Automatic sync:</b> GitHub Actions rebuilds the dashboard when tasks change or on a schedule</li>
+<li><b>One way to count:</b> The progress metrics come from my project management course materials, and AI helped turn them into code; the first project weights progress by estimated person-days, while the second counts completed acceptance criteria, and a closed task counts as done</li>
+<li><b>Team view:</b> The Gantt chart, late tasks and risks sit in one place, so people can see what comes before and after their own work</li>
+<li><b>Personal view:</b> Each member sees last week, this week and next week, and can export an A4 PDF when a report is due</li>
+<li><b>Daily digest:</b> On the five-person project, Discord gets a daily list of blocked, overdue, awaiting-review and due-this-week items</li>
+</ol>
+
+<h2><span lang="zh">工具之外，我每天做的事</span><span lang="en">What I still do every day</span></h2>
+<p lang="zh">有了自動推播，我還是會每天提醒大家目前的進度。我會把還沒審核的 PR，以及進度和計畫的落差，整理成一段文字同步給團隊。推播是系統發的，但現在該先處理哪一件，還是由我來跟大家說。</p>
+<p lang="en">Even with automatic updates, I remind the team where we stand every day. I sum up the pull requests still waiting for review and the gap between progress and plan in one short message. The system sends the updates, but I still tell everyone what to deal with first.</p>
+
+<h2><span lang="zh">結果</span><span lang="en">Result</span></h2>
+<p lang="zh">3 人專案是初步的設計，當時就作為團隊正式的進度來源。到了目前進行中的 5 人專案，我把它再優化，加上 Discord 每日推播，讓組員直接收到通知。我也把建置方式整理成 SOP，讓其他團隊可以照著做。</p>
+<p lang="en">The three-person project was the first version, and the team used it as its official progress source. For the five-person project now in progress, I improved it with daily Discord notifications that reach everyone directly. I also wrote the setup up as an SOP so other teams can use it.</p>
+
+<h2><span lang="zh">我的護城河</span><span lang="en">My moat</span></h2>
+<p lang="zh">只要給我一個方向，我就能把整個流程想出來。我會從做起來不順的地方著手，找到更順的做法，然後持續優化。</p>
+<p lang="en">Give me a direction and I can work out the whole workflow. I start from the parts that are not running smoothly, find a better way, and keep improving it.</p>
+
+<h2><span lang="zh">可攜式能力</span><span lang="en">Portable skills</span></h2>
+<p lang="zh">這個專案用到的三項能力，換了產業和工具也用得上</p>
+<p lang="en">Three skills from this project that carry over to other industries and tools</p>
+<ul lang="zh">
+<li><b>發現問題：</b>看出進度表需要有人另外維護，反而成了團隊額外的工作</li>
+<li><b>改善流程：</b>重新設計成組員更新任務，甘特圖就跟著更新，不用再另外回報</li>
+<li><b>持續優化：</b>先在 3 人專案做出初步版本，再到 5 人專案加上 Discord 推播</li>
+</ul>
+<ul lang="en">
+<li><b>Spotting problems:</b> Saw that the progress sheet needed separate upkeep and had become extra work for the team</li>
+<li><b>Improving workflows:</b> Redesigned it so that updating a task updates the Gantt chart, with no separate reporting</li>
+<li><b>Continuous improvement:</b> Built a first version for a three-person project, then added Discord notifications for a five-person one</li>
+</ul>
+
+<footer><a href="https://kellychen413.github.io/Team-Project_gov-it-tender-analytics/"><span lang="zh">看儀表板</span><span lang="en">Open the dashboard</span></a><a href="https://claude.ai/artifact/3F6edFsbt1wYg4yngDdx3z"><span lang="zh">看 SOP（中文）</span><span lang="en">Read the SOP (Chinese)</span></a><a href="./#contact"><span lang="zh">聯絡我</span><span lang="en">Contact me</span></a></footer>
+</main>
+<script>
+const root=document.documentElement,btns=document.querySelectorAll("[data-l]");
+const setL=l=>{root.dataset.lang=l;root.lang=l=="zh"?"zh-Hant":"en";btns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.l==l));try{localStorage.setItem("kc-lang",l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem("kc-lang")}catch(e){}
+setL(saved||((navigator.language||"").toLowerCase().startsWith("zh")?"zh":"en"));
+btns.forEach(b=>b.addEventListener("click",()=>setL(b.dataset.l)));
+</script>
+</body>
+</html>
