@@ -150,13 +150,15 @@ body{position:relative}
 h2{position:relative;font-size:clamp(44px,5.6vw,78px);line-height:1.1}
 h2::before{content:"";position:absolute;left:calc(var(--g)*-1 - 5px);top:.42em;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--acc);z-index:2}
 /* hero */
-.hero{background:repeating-linear-gradient(transparent 0 55px,var(--line) 55px 56px) 0 0/100% 392px no-repeat}
+/* opaque and above #rule, so the double rule starts at Experience */
+.hero{position:relative;z-index:2;background:var(--bg)}
+.hero>.wrap{padding-left:0}
 .hero .top{grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:24px}
-.hero h1{font-size:clamp(76px,11.6vw,164px);line-height:.92;letter-spacing:-.03em}
-.hero h1 .nm{display:block;max-width:3em}
-.slogan{font-size:clamp(20px,2vw,28px);margin-top:26px}
-.status{position:absolute;left:0;top:10px;width:calc(var(--m) - 28px);margin:0;font-size:14px;line-height:1.7}
-.hero p.sum{margin:14px 0 28px}
+.hero h1{font-size:clamp(46px,6vw,84px);line-height:1.05;letter-spacing:-.02em}
+.hero h1 .nm{display:block}
+.slogan{font-size:clamp(20px,2vw,28px);margin-top:16px}
+.status{font-size:16px;line-height:1.7;margin:0 0 28px;max-width:36em;text-wrap:balance}
+.hero p.sum{margin:20px 0 12px}
 .portrait{width:min(300px,100%);margin:56px}
 .portrait::before,.portrait::after{content:"";position:absolute;border-radius:50%;border:1px solid var(--line2);pointer-events:none}
 .portrait::before{inset:-34px;border-top:2px solid var(--acc);animation:spin 14s linear infinite reverse}
@@ -202,7 +204,7 @@ h2::before{content:"";position:absolute;left:calc(var(--g)*-1 - 5px);top:.42em;w
 .edu{padding-left:0}
 :root{--m:0px;--g:26px}
 
-.status{position:static;width:auto;margin-bottom:18px}
+
 .exp{margin-left:0}
 .grp>h3{position:static;width:auto;margin-bottom:14px}.grp>h3 span{position:static}
 .job{grid-template-columns:minmax(0,1fr);gap:12px}
@@ -232,10 +234,10 @@ h2::before{content:"";position:absolute;left:calc(var(--g)*-1 - 5px);top:.42em;w
 <header class="band hero" id="top"><div class="wrap">
   <div class="top">
     <div>
-      <div class="status"><span lang="zh">想找 AI 應用或數據分析的工作，特別是風控與支付領域，稅務、法律相關也有興趣</span><span lang="en">Looking for AI application or data analysis roles, especially in risk and payments; also open to tax and legal</span></div>
       <h1><span class="nm">Kelly Chen</span><em class="slogan">Never try, never know.</em></h1>
       <p class="sum" lang="zh">在每一段職涯裡，我都是那個讓流程持續變好的人，也一直期許自己成為更厲害的人</p>
       <p class="sum" lang="en">In every role, I've been the one who keeps making things better, and I keep pushing to become truly great at what I do</p>
+      <div class="status"><span lang="zh">想找 AI 應用或數據分析的工作，特別是風控與支付領域，稅務、法律相關也有興趣</span><span lang="en">Looking for AI application or data analysis roles, especially in risk and payments; also open to tax and legal</span></div>
       <div class="cta">
         <a class="btn pri" href="#contact"><span lang="zh">聯絡我</span><span lang="en">Get in touch</span></a>
         <a class="btn" href="https://www.linkedin.com/in/kelly-chen-1a68543b4">LinkedIn</a>
